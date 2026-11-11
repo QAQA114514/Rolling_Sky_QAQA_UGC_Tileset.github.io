@@ -13,14 +13,14 @@
   
   },
   {
-    "name": "QAQA s tileset LanZou Cloud Link (pass = 7jcf) 1.4.7",
-    "url": "https://wwbwg.lanzouv.com/ivhrE4ep7lxa",
+    "name": "QAQA s tileset without id LanZou Cloud Link (pass = 8x3x) 1.4.8",
+    "url": "https://wwbwg.lanzouv.com/iybr34fk3waf",
     "icon": "icons/lanzou.png",
     "d": true
   },
   {
-    "name": "QAQA s tileset with id LanZou Cloud Link (pass = bo61) 1.4.7",
-    "url": "https://wwbwg.lanzouv.com/iha7A4ep7lob",
+    "name": "QAQA s tileset with id LanZou Cloud Link (pass = axwk) 1.4.8",
+    "url": "https://wwbwg.lanzouv.com/iBHcg4fk3woj",
     "icon": "icons/lanzou.png",
     "d": true
   }
